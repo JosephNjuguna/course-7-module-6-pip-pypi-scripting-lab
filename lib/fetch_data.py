@@ -1,8 +1,9 @@
 import requests
 
-from lib.generate_log import generate_log
+from generate_log import generate_log
 
 API_URL = "https://jsonplaceholder.typicode.com/posts/1"
+
 
 def fetch_data(url=API_URL):
     """Fetch JSON from a public API using the third-party `requests` package."""
@@ -14,6 +15,7 @@ def fetch_data(url=API_URL):
     if response.status_code == 200:
         return response.json()
     return {}
+
 
 if __name__ == "__main__":
     post = fetch_data()
